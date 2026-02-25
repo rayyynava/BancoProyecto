@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Gestión de Registros</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+        }
+        h1 {
+            color: #2c3e50;
+        }
+        form {
+            margin-bottom: 30px;
+        }
+        input, select {
+            padding: 8px;
+            margin: 5px;
+        }
+        button {
+            padding: 8px 15px;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        table {
+            border-collapse: collapse;
+            width: 80%;
+        }
+        table, th, td {
+            border: 1px solid #ccc;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #f4f4f4;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Gestión de Registros</h1>
+
+<h2>Nuevo Registro</h2>
+
+<form method="post" action="registro">
+    <input type="text" name="nombre" placeholder="Nombre" required>
+    <input type="text" name="descripcion" placeholder="Descripción">
+    
+    <select name="categoria">
+        <option value="">Seleccione categoría</option>
+        <option value="Categoria A">Categoria A</option>
+        <option value="Categoria B">Categoria B</option>
+    </select>
+    
+    <button type="submit">Guardar</button>
+</form>
+
+<h2>Lista de Registros</h2>
+<a href="listado">Ver listado real</a>
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Descripción</th>
+            <th>Categoría</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>Ejemplo</td>
+            <td>Registro demo</td>
+            <td>Categoria A</td>
+            <td>
+                <button>Editar</button>
+                <button style="background-color:red;">Eliminar</button>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+</body>
+</html>
